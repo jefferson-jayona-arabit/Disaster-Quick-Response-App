@@ -1,0 +1,61 @@
+com.example.disasterquickresponse.app-slidingpanelayout-1.2.0-0 C:\Users\ACER\.gradle\caches\8.10\transforms\01e0cf65fec5802da20e3934af66165f\transformed\slidingpanelayout-1.2.0\res
+com.example.disasterquickresponse.app-browser-1.4.0-1 C:\Users\ACER\.gradle\caches\8.10\transforms\05a7eb5d24353ce0cc25ce4323ebf40d\transformed\browser-1.4.0\res
+com.example.disasterquickresponse.app-navigation-ui-ktx-2.7.6-2 C:\Users\ACER\.gradle\caches\8.10\transforms\0c6f738948c2eebfa88ecb2d43d45e88\transformed\navigation-ui-ktx-2.7.6\res
+com.example.disasterquickresponse.app-jetified-emoji2-views-helper-1.2.0-3 C:\Users\ACER\.gradle\caches\8.10\transforms\0f0ada2d6c6edcece8793560b9beeb03\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.example.disasterquickresponse.app-jetified-play-services-base-18.1.0-4 C:\Users\ACER\.gradle\caches\8.10\transforms\10bb997a0fa759d6fa07fbce3b7ebac6\transformed\jetified-play-services-base-18.1.0\res
+com.example.disasterquickresponse.app-jetified-fragment-ktx-1.6.2-5 C:\Users\ACER\.gradle\caches\8.10\transforms\195c20905a67075c540e30949a70ad0b\transformed\jetified-fragment-ktx-1.6.2\res
+com.example.disasterquickresponse.app-jetified-savedstate-1.2.1-6 C:\Users\ACER\.gradle\caches\8.10\transforms\1a91f3392879c4dd4b9ce45462ac652d\transformed\jetified-savedstate-1.2.1\res
+com.example.disasterquickresponse.app-jetified-lifecycle-process-2.6.2-7 C:\Users\ACER\.gradle\caches\8.10\transforms\1ec041868205bc1d8d505421524512a6\transformed\jetified-lifecycle-process-2.6.2\res
+com.example.disasterquickresponse.app-jetified-activity-1.8.0-8 C:\Users\ACER\.gradle\caches\8.10\transforms\1ff7f6c4657bf068d477137d42e57376\transformed\jetified-activity-1.8.0\res
+com.example.disasterquickresponse.app-appcompat-1.6.1-9 C:\Users\ACER\.gradle\caches\8.10\transforms\20c50deadaf907e8f357f5519a45bf29\transformed\appcompat-1.6.1\res
+com.example.disasterquickresponse.app-lifecycle-viewmodel-2.6.2-10 C:\Users\ACER\.gradle\caches\8.10\transforms\28180a55b72900c83622d83766204c2a\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.disasterquickresponse.app-recyclerview-1.1.0-11 C:\Users\ACER\.gradle\caches\8.10\transforms\3541c312509ab37842085c555890b580\transformed\recyclerview-1.1.0\res
+com.example.disasterquickresponse.app-navigation-common-ktx-2.7.6-12 C:\Users\ACER\.gradle\caches\8.10\transforms\35758d0a5ea7951dfef9cbb6443597ce\transformed\navigation-common-ktx-2.7.6\res
+com.example.disasterquickresponse.app-cardview-1.0.0-13 C:\Users\ACER\.gradle\caches\8.10\transforms\3b377447d54285cd93b9a53f10da8471\transformed\cardview-1.0.0\res
+com.example.disasterquickresponse.app-jetified-viewpager2-1.0.0-14 C:\Users\ACER\.gradle\caches\8.10\transforms\3c7cad412daea26457955709a95dd5b7\transformed\jetified-viewpager2-1.0.0\res
+com.example.disasterquickresponse.app-navigation-ui-2.7.6-15 C:\Users\ACER\.gradle\caches\8.10\transforms\3db5a1503d59aad69333e6fff672b8c3\transformed\navigation-ui-2.7.6\res
+com.example.disasterquickresponse.app-jetified-emoji2-1.2.0-16 C:\Users\ACER\.gradle\caches\8.10\transforms\491524b454ffe9e8aed0396cd61eaa3d\transformed\jetified-emoji2-1.2.0\res
+com.example.disasterquickresponse.app-navigation-runtime-2.7.6-17 C:\Users\ACER\.gradle\caches\8.10\transforms\4e89bed2280e834653356e58c5c50b9f\transformed\navigation-runtime-2.7.6\res
+com.example.disasterquickresponse.app-navigation-fragment-ktx-2.7.6-18 C:\Users\ACER\.gradle\caches\8.10\transforms\5a6c87b1f38b70605549b2b559e3d8db\transformed\navigation-fragment-ktx-2.7.6\res
+com.example.disasterquickresponse.app-navigation-common-2.7.6-19 C:\Users\ACER\.gradle\caches\8.10\transforms\5b96f6314ad9db984b96fcc53f799d7f\transformed\navigation-common-2.7.6\res
+com.example.disasterquickresponse.app-jetified-ads-adservices-1.0.0-beta05-20 C:\Users\ACER\.gradle\caches\8.10\transforms\5bb5e9ad3656f9fe9d797c7579f76dd3\transformed\jetified-ads-adservices-1.0.0-beta05\res
+com.example.disasterquickresponse.app-jetified-activity-ktx-1.8.0-21 C:\Users\ACER\.gradle\caches\8.10\transforms\5f37829c566316d3fd2d756b170adab7\transformed\jetified-activity-ktx-1.8.0\res
+com.example.disasterquickresponse.app-core-runtime-2.2.0-22 C:\Users\ACER\.gradle\caches\8.10\transforms\5f5224136e638aa2f69428c684bdbb73\transformed\core-runtime-2.2.0\res
+com.example.disasterquickresponse.app-jetified-savedstate-ktx-1.2.1-23 C:\Users\ACER\.gradle\caches\8.10\transforms\6eaccf399f4ad002d608efb35fb3f780\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.disasterquickresponse.app-navigation-runtime-ktx-2.7.6-24 C:\Users\ACER\.gradle\caches\8.10\transforms\739d15fd75fe954a418206651f9c756f\transformed\navigation-runtime-ktx-2.7.6\res
+com.example.disasterquickresponse.app-swiperefreshlayout-1.1.0-25 C:\Users\ACER\.gradle\caches\8.10\transforms\7662a1ff66d431678864740b03a5b67c\transformed\swiperefreshlayout-1.1.0\res
+com.example.disasterquickresponse.app-jetified-play-services-measurement-api-21.5.0-26 C:\Users\ACER\.gradle\caches\8.10\transforms\76e81d3a26c132b933da8aae6afa0132\transformed\jetified-play-services-measurement-api-21.5.0\res
+com.example.disasterquickresponse.app-material-1.11.0-27 C:\Users\ACER\.gradle\caches\8.10\transforms\786f5186b58c5c79a2be748ba16bcdf1\transformed\material-1.11.0\res
+com.example.disasterquickresponse.app-coordinatorlayout-1.1.0-28 C:\Users\ACER\.gradle\caches\8.10\transforms\796c10f9b231518ea042a4568c4c2896\transformed\coordinatorlayout-1.1.0\res
+com.example.disasterquickresponse.app-jetified-annotation-experimental-1.3.0-29 C:\Users\ACER\.gradle\caches\8.10\transforms\7c1d12ba8b1b2b906cce33aae2ef3507\transformed\jetified-annotation-experimental-1.3.0\res
+com.example.disasterquickresponse.app-jetified-window-1.0.0-30 C:\Users\ACER\.gradle\caches\8.10\transforms\7f1dd04d3d120b69a24d05d5482ab0e1\transformed\jetified-window-1.0.0\res
+com.example.disasterquickresponse.app-jetified-startup-runtime-1.1.1-31 C:\Users\ACER\.gradle\caches\8.10\transforms\82540a8473abd946d71a74a8902a0401\transformed\jetified-startup-runtime-1.1.1\res
+com.example.disasterquickresponse.app-lifecycle-livedata-core-2.6.2-32 C:\Users\ACER\.gradle\caches\8.10\transforms\829eb8ae33340e56412b6f07bc63c6b1\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.disasterquickresponse.app-core-1.12.0-33 C:\Users\ACER\.gradle\caches\8.10\transforms\8dbca325fa61ad69c1bcd7d0dead0015\transformed\core-1.12.0\res
+com.example.disasterquickresponse.app-jetified-lifecycle-viewmodel-savedstate-2.6.2-34 C:\Users\ACER\.gradle\caches\8.10\transforms\8de965d3172d1db14b454d16a54a80be\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.disasterquickresponse.app-lifecycle-livedata-2.6.2-35 C:\Users\ACER\.gradle\caches\8.10\transforms\9400b6956eb58a8d33810a9dcf644ddd\transformed\lifecycle-livedata-2.6.2\res
+com.example.disasterquickresponse.app-jetified-appcompat-resources-1.6.1-36 C:\Users\ACER\.gradle\caches\8.10\transforms\a36e5049074da71e8c6225fa00d9fa29\transformed\jetified-appcompat-resources-1.6.1\res
+com.example.disasterquickresponse.app-jetified-play-services-maps-18.2.0-37 C:\Users\ACER\.gradle\caches\8.10\transforms\aefeae1e4842274fe6ba89747fab9c4b\transformed\jetified-play-services-maps-18.2.0\res
+com.example.disasterquickresponse.app-constraintlayout-2.1.4-38 C:\Users\ACER\.gradle\caches\8.10\transforms\afe9434caba1899f24dd343073ab1d37\transformed\constraintlayout-2.1.4\res
+com.example.disasterquickresponse.app-fragment-1.6.2-39 C:\Users\ACER\.gradle\caches\8.10\transforms\b0534c925fbd16e1322bb4781be5bcee\transformed\fragment-1.6.2\res
+com.example.disasterquickresponse.app-jetified-lifecycle-runtime-ktx-2.6.2-40 C:\Users\ACER\.gradle\caches\8.10\transforms\baa63c8f1b348977c07bd1d548f22ba4\transformed\jetified-lifecycle-runtime-ktx-2.6.2\res
+com.example.disasterquickresponse.app-jetified-lifecycle-livedata-core-ktx-2.6.2-41 C:\Users\ACER\.gradle\caches\8.10\transforms\bf02bdd102490c745aa15f78b3b4602c\transformed\jetified-lifecycle-livedata-core-ktx-2.6.2\res
+com.example.disasterquickresponse.app-lifecycle-runtime-2.6.2-42 C:\Users\ACER\.gradle\caches\8.10\transforms\c52f0fa2362a2164a2164a89113c50df\transformed\lifecycle-runtime-2.6.2\res
+com.example.disasterquickresponse.app-navigation-fragment-2.7.6-43 C:\Users\ACER\.gradle\caches\8.10\transforms\c552193d6f1d7ac719b9bb5fba3b6178\transformed\navigation-fragment-2.7.6\res
+com.example.disasterquickresponse.app-jetified-glide-4.16.0-44 C:\Users\ACER\.gradle\caches\8.10\transforms\c94c4f501d1fd0f53c3605a960ddc65c\transformed\jetified-glide-4.16.0\res
+com.example.disasterquickresponse.app-jetified-play-services-basement-18.1.0-45 C:\Users\ACER\.gradle\caches\8.10\transforms\cc8bd130459ae8ed85e4be541dc7e72d\transformed\jetified-play-services-basement-18.1.0\res
+com.example.disasterquickresponse.app-drawerlayout-1.1.1-46 C:\Users\ACER\.gradle\caches\8.10\transforms\dd45d06a90f4177f759f78208de35102\transformed\drawerlayout-1.1.1\res
+com.example.disasterquickresponse.app-jetified-profileinstaller-1.3.0-47 C:\Users\ACER\.gradle\caches\8.10\transforms\dfebc01eb58e84bc947649db5e680ca1\transformed\jetified-profileinstaller-1.3.0\res
+com.example.disasterquickresponse.app-transition-1.4.1-48 C:\Users\ACER\.gradle\caches\8.10\transforms\e27acb9641a1ef43117b7050fd95c43c\transformed\transition-1.4.1\res
+com.example.disasterquickresponse.app-jetified-firebase-common-20.4.2-49 C:\Users\ACER\.gradle\caches\8.10\transforms\ea4841981be606c6fb5f0c1ba8afef68\transformed\jetified-firebase-common-20.4.2\res
+com.example.disasterquickresponse.app-jetified-core-ktx-1.12.0-50 C:\Users\ACER\.gradle\caches\8.10\transforms\ed45da564c16e282280222c3a6e20b7e\transformed\jetified-core-ktx-1.12.0\res
+com.example.disasterquickresponse.app-jetified-lifecycle-viewmodel-ktx-2.6.2-51 C:\Users\ACER\.gradle\caches\8.10\transforms\eda84c3c44399124ab07bcc4065491c3\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\res
+com.example.disasterquickresponse.app-jetified-ads-adservices-java-1.0.0-beta05-52 C:\Users\ACER\.gradle\caches\8.10\transforms\fd007f17fe0fa6147dabb033acb4fe4e\transformed\jetified-ads-adservices-java-1.0.0-beta05\res
+com.example.disasterquickresponse.app-google-services-53 F:\disaster_quick_response_app_fixed_final (1)\app\build\generated\res\google-services\debug
+com.example.disasterquickresponse.app-pngs-54 F:\disaster_quick_response_app_fixed_final (1)\app\build\generated\res\pngs\debug
+com.example.disasterquickresponse.app-resValues-55 F:\disaster_quick_response_app_fixed_final (1)\app\build\generated\res\resValues\debug
+com.example.disasterquickresponse.app-mergeDebugResources-56 F:\disaster_quick_response_app_fixed_final (1)\app\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.example.disasterquickresponse.app-mergeDebugResources-57 F:\disaster_quick_response_app_fixed_final (1)\app\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.example.disasterquickresponse.app-merged_res-58 F:\disaster_quick_response_app_fixed_final (1)\app\build\intermediates\merged_res\debug
+com.example.disasterquickresponse.app-debug-59 F:\disaster_quick_response_app_fixed_final (1)\app\src\debug\res
+com.example.disasterquickresponse.app-main-60 F:\disaster_quick_response_app_fixed_final (1)\app\src\main\res

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "774520783943",
+    "project_id": "disaster-quick-response",
+    "storage_bucket": "disaster-quick-response.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774520783943:android:8072fe537a423184abdd62",
+        "android_client_info": {
+          "package_name": "com.example.disasterquickresponse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVTKHH_PwXJNJw9rZMYySk2Eg69JqyQek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

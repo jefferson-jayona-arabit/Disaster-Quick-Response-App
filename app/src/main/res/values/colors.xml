@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- App specific colors -->
+    <color name="primary">#FF5722</color>
+    <color name="primary_dark">#E64A19</color>
+    <color name="colorPrimary">#FF5722</color>
+    <color name="colorPrimaryDark">#E64A19</color>
+    <color name="colorAccent">#607D8B</color>
+    <color name="primary_light">#FFCCBC</color>
+    <color name="accent">#607D8B</color>
+    <color name="background">#FFFFFF</color>
+    
+    <color name="emergency_red">#F44336</color>
+    <color name="caution_orange">#FF9800</color>
+    <color name="safe_green">#4CAF50</color>
+    
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent">#80000000</color>
+    
+    <!-- Text colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_white">#FFFFFF</color>
+    
+    <!-- Background colors -->
+    <color name="bg_light">#F5F5F5</color>
+    <color name="bg_card">#FFFFFF</color>
+    
+    <!-- Emergency status colors -->
+    <color name="status_pending">#FF9800</color>
+    <color name="status_assigned">#2196F3</color>
+    <color name="status_en_route">#03A9F4</color>
+    <color name="status_on_scene">#4CAF50</color>
+    <color name="status_resolved">#8BC34A</color>
+    <color name="status_cancelled">#F44336</color>
+
+    <!-- Add missing colors -->
+    <color name="dark_gray">#444444</color>
+    <color name="warning_light">#FFF3CD</color> <!-- light yellow -->
+    <color name="success_light">#D4EDDA</color> <!-- light green -->
+</resources>

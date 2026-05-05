@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">774520783943</string>
+    <string name="google_api_key" translatable="false">AIzaSyDVTKHH_PwXJNJw9rZMYySk2Eg69JqyQek</string>
+    <string name="google_app_id" translatable="false">1:774520783943:android:8072fe537a423184abdd62</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDVTKHH_PwXJNJw9rZMYySk2Eg69JqyQek</string>
+    <string name="google_storage_bucket" translatable="false">disaster-quick-response.firebasestorage.app</string>
+    <string name="project_id" translatable="false">disaster-quick-response</string>
+</resources>

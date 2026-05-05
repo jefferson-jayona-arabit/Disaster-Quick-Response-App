@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Disaster Quick Response</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="submit">Submit</string>
+    <string name="save">Save</string>
+    <string name="close">Close</string>
+    <string name="loading">Loading…</string>
+    <string name="error_occurred">An error occurred</string>
+
+    <!-- Auth -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="phone">Phone</string>
+    <string name="municipality">Municipality</string>
+    <string name="create_account">Create Account</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="logout">Logout</string>
+
+    <!-- Role Selection -->
+    <string name="select_role">Select Role</string>
+    <string name="civilian">Civilian</string>
+    <string name="responder">Responder</string>
+    <string name="specialization">Specialization</string>
+
+    <!-- Dashboard -->
+    <string name="detecting_your_location">Detecting your location…</string>
+    <string name="refresh_location">Refresh Location</string>
+    <string name="request_help">Request Help</string>
+    <string name="emergency_numbers">Emergency Numbers</string>
+    <string name="municipality_unknown">Municipality: Unknown</string>
+    <string name="municipality_loading">Municipality:</string>
+    <string name="specialization_loading">Specialization:</string>
+    <string name="active_incidents_loading">Active Incidents:</string>
+    <string name="no_active_incidents">No active incidents to display</string>
+    <string name="loading_address">Loading address…</string>
+
+    <!-- Emergency Request -->
+    <string name="emergency_type">Emergency Type</string>
+    <string name="description">Description</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_photo">Choose Photo</string>
+    <string name="describe_emergency">Describe your emergency</string>
+    <string name="send_request">Send Request</string>
+
+    <!-- Emergency Call -->
+    <string name="search">Search</string>
+    <string name="search_municipality">Search municipality</string>
+    <string name="no_municipalities_found">No municipalities found</string>
+    <string name="call">Call</string>
+
+    <!-- Incident Details -->
+    <string name="view_location">View Location</string>
+    <string name="contact_reporter">Contact Reporter</string>
+    <string name="update_status">Update Status</string>
+    <string name="add_note">Add Note</string>
+    <string name="your_note">Your note</string>
+    <string name="notes">Notes</string>
+    <string name="no_notes">No notes yet</string>
+
+
+    <!-- MISSING STRINGS ADDED -->
+    <string name="welcome_to_disaster_quick_response">Welcome to Disaster Quick Response</string>
+    <string name="your_current_location">Your current location</string>
+    <string name="emergency_options">Emergency Options</string>
+    <string name="request_emergency_help">Request Emergency Help</string>
+    <string name="no_internet_connection">No Internet Connection</string>
+    <string name="offline_mode_description">You are currently in offline mode. Some features may not be available.</string>
+    <string name="find_emergency_number">Find Emergency Number</string>
+    <string name="remember">Remember</string>
+    <string name="emergency_instructions">Emergency Instructions</string>
+    <string name="app_logo">Disaster Quick Response</string>
+    <string name="app_slogan">Helping you respond to disasters quickly and safely.</string>
+    <string name="select_your_role">Select Your Role</string>
+
+    <string name="refresh">Refresh</string>
+
+
+    <!-- Main Options -->
+    <string name="i_need_help_civilian">I Need Help (Civilian)</string>
+    <string name="i_am_a_responder">I Am a Responder</string>
+
+    <!-- Register -->
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="registration_note">Note: Use real information for faster response.</string>
+
+    <!-- Responder Dashboard -->
+    <string name="responder_name">Responder Name</string>
+    <string name="you_will_be_notified">You will be notified when an emergency is reported.</string>
+
+
+</resources>

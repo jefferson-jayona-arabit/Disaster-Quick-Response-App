@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.disasterquickresponse.app-mergeDebugResources-57:/layout/activity_login.xml",
+        "source": "com.example.disasterquickresponse.app-main-60:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.disasterquickresponse.app-mergeDebugResources-57:/layout/activity_responder_dashboard.xml",
+        "source": "com.example.disasterquickresponse.app-main-60:/layout/activity_responder_dashboard.xml"
+    },
+    {
+        "merged": "com.example.disasterquickresponse.app-mergeDebugResources-57:/layout/activity_register.xml",
+        "source": "com.example.disasterquickresponse.app-main-60:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.disasterquickresponse.app-mergeDebugResources-57:/layout/activity_civilian_dashboard.xml",
+        "source": "com.example.disasterquickresponse.app-main-60:/layout/activity_civilian_dashboard.xml"
+    },
+    {
+        "merged": "com.example.disasterquickresponse.app-mergeDebugResources-57:/layout/activity_main.xml",
+        "source": "com.example.disasterquickresponse.app-main-60:/layout/activity_main.xml"
+    }
+]
